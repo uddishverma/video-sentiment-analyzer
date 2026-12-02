@@ -1,0 +1,21 @@
+Verification record — 2026-12-02
+
+Both applications have durable local demo workflows, source code, environment examples,
+Prisma schemas/migrations, CI configuration, deployment documentation, and Dockerfiles.
+No cloud infrastructure has been provisioned. No GitHub upload has occurred yet.
+
+PASS: 10 Node/TypeScript tests (authentication, tenant isolation, atomic quotas,
+analysis lifecycle and demo honesty). One PostgreSQL integration test skipped because
+TEST_DATABASE_URL is unset. PASS: 2 Python unit tests with model calls mocked.
+PASS: Prisma schema validation; next typegen and TypeScript checks.
+PASS: browser local sign-in and dashboard rendering; demo analysis lifecycle exercised
+through API integration tests, not a completed browser submission.
+BLOCKED: full production build compiles and type-checks but Windows returns EPERM
+while Next.js creates _global-error.segments/_global-error during prerendering.
+Reproduced in an isolated checkout; Linux CI/container build is provided but not run.
+Real PyTorch/Transformers inference and SageMaker/S3 integration have not been exercised.
+
+Dependency installation audit: zero vulnerabilities on the last successful audit.
+Node 24.22.3; Next.js 16.4.6; Prisma 7.10.1.
+Provider-dependent CI and Docker execution are not claimed as completed.
+GitHub CLI is installed in the sibling work/tooling/gh/bin directory but is not signed in.
